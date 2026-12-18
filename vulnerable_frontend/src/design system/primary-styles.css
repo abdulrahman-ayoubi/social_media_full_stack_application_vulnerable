@@ -1,0 +1,11 @@
+* {
+  box-sizing: Border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+a {
+  text-decoration: none;
+}
+:root {
+  --primary: #1678f2;
+  --white: white;
+}
